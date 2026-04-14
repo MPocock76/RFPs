@@ -1,0 +1,10 @@
+# Ignore original submission files if they contain sensitive data
+# Comment these out if you want to commit them
+# submissions/
+
+# Mac system files
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
